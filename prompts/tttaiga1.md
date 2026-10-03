@@ -53,7 +53,21 @@ bantu adjust item card pada list page:
 kenapa ketika submit pada form bulk update, kok malah ke logout?
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+```
+Auth has two competing paths. index.php reads localStorage('taiga_token') but api.php authenticates via $_SESSION. That dual model is an XSS risk (token in localStorage) and breaks the "session PHP untuk otentikasi" rule in AGENTS.md.
+Own rules are violated. AGENTS.md says don't write HTML in JS / use <template> or wiet, yet index.php and usors.php build large HTML via jQuery template literals. If this is the pilot for wiet/web-skit, the inline-JS pages send the wrong signal.
+Half-built structure: app/routes.php, app/pages.php, app/pages/, app/views/ are all empty stubs while real pages live as top-level *.php. Pick one layout and delete the dead scaffolding.
+Manual JWT parsing in api.php:132-151 works but is fragile — worth consolidating into the proxy helper.
+
+````
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+bantu adjust:
+- setiap card di list page, kasih link untuk bisa langsung ke taiga
+- untuk deskripsi dan komentar, isinya itu bisa html atau markdown, jadi perlu pakai innerHTML bukan innerText.
+- untuk filter user, kalo belum pilih project, munculkan semua user yang ada.
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

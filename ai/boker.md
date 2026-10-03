@@ -47,3 +47,42 @@ update these agent skills based on current project implementation:
 - chrome-ext-esm
 
 remove unused,redundant code.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+bantu fix bug.
+
+ketika submit URL, kenapa kok URL masih bisa diakses.
+tapi kejadiannya tidak konsisten kadang langsung berefek, kadang delay, kadang tidak ngefek.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+aku ingin kamu pelajari ini `https://developer.chrome.com/docs/extensions/how-to/test/end-to-end-testing`
+lalu bikin agent skill dengan nama `chrome-ext-testing` dalam proyek.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+bantu audit dengan validasi dan evaluasi mekanisme how URL is blocked.
+catat & simpan hasil analisa mu ke `C:\projects\anoop\anovsiradj.github.io\.agents\works\001.md`.
+
+jadi masalah utama yg masih ku alami dan belum tau solusinya adalah:
+setelah URL didaftarkan, laman masih bisa diakses,
+seakan2 fungsi intercept terhadap request tidak berfungsi.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+pindah file
+dari `C:\projects\anoop\anovsiradj.github.io\.agents\works\001.md`
+ke `C:\projects\anoop\boker\.agents\works\001.md`.
+
+lalu jadikan `001.md` sebagai planning untuk implementasi perbaikan/penyesuaian,
+tambahkan juga todolist/checklist disitu.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+sudah aku cek di chrome, URL is blocked, bagus.
+
+aku ingin kamu bikin agent skill dengan nama `chrome-ext-api`,
+berdasarkan `https://developer.chrome.com/docs/extensions/reference/api`,
+berdasarkan API yang digunakan di proyek ini.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

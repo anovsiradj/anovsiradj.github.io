@@ -33,3 +33,27 @@ i also changed the CHANGE.md file.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 i have deleted the mod.ts file, no need for entry point.
 where is the watch task in deno.json?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+bantu fix bug.
+
+entah kenapa ketika sedang nonton video inputs kereset.
+tapi ketika aku ubah salah satu input, value inputs kembali, tapi tidak update inputs.
+contoh: tadi aku zoom jadi 2, tiba2 tereset jadi satu, ketika aku rotate, zoom kembali jadi 2, tpai input tetap 1.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+di options.html ada toggle Hide YouTube UI elements rename itu jadi `YouTube Toggle Controls`.
+aku ingin fungsinya diubah supaya setiap builtin controls bisa di toggle hide/show.
+
+jadi kurang lebih konsepnya seperti ini:
+- kalo toggle controls on, bisa menentukan hide/show setiap controls.
+- kalo toggle controls off, fitur hide setiap controls disabled.
+
+untuk menunjang itu, barusan aku bikin file `config.js`.
+
+interogate me until you have 100% confident about what I actually want, not what I think I should want.
+When in doubt, prompt it out.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+rename "YouTube Toggle Controls" jadi "Hide Builtin Controls", karena lebih make sense.

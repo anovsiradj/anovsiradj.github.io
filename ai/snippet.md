@@ -66,3 +66,7 @@ create documentation in a research paper style about the current implementation,
 dont make it too technical.
 
 # ui/ux
+
+# brain
+
+jangan lupa, untuk selalu catat & simpan current state ke files brains.
