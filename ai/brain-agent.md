@@ -1,6 +1,5 @@
-# AGENT ENTRYPOINT
+# AGENT MANDATORY BOOTSTRAP PROTOCOL
 
-**MANDATORY BOOTSTRAP PROTOCOL:**
 Before processing any user request or analyzing code, execute this exact sequence:
 
 1. **CALL TOOL:** Read `./.agents/BRAINS.md` IMMEDIATELY.

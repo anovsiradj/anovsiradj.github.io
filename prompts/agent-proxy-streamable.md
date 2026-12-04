@@ -65,6 +65,35 @@ aku changed beberapa files:
 - aku nambah `modelsConfigs`, tujuannya shared config berdasarkan key yang berupa string regexp.
 
 bantu garap.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+btw kenapa di `app.ts:174` pakai regexp?
+isnt it just simply to foward it.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+disederhanakan aja, di trim/split.
+
+aku ingin `cli.ts` tidak hanya untuk debug chat,
+tapi bisa digunakan untuk lainnya (modules).
+gambarannya kurang lebih seperti ini:
+- `deno task cli chat` untuk debug chat bisa menentukan argumen untuk agent/model dan message
+- `deno task cli model:list` untuk mendapatkan model list
+- `deno task cli model:info`
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+untuk arguments jangan manual, sudah builtin di deno,
+cek docs `https://docs.deno.com/api/deno/runtime/`.
+
+kamu perlu eksekusi tests juga, kalo ada penyesuaian tinggal ditambahkan.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+for `configSecrets.ts` kan sudah di ignore,
+why you assume it will be commited? doesnt make sense.
+
+for `deno.json` remove outdated info from readme, tell to see `deno.json` directly.
+
+for `dapat membuat maintenance sulit jika berkembang` i dont care about best practices.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

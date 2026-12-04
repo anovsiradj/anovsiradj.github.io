@@ -35,3 +35,25 @@ jadi yang aku maksud "debug di browser" adalah:
 
 maka dari itu, aku ingin di masing2 package.json ada script dengan nama `watch` (pada dasarnya istilah ini sama dengan `dev`),
 ketika dijalankan, fungsinya adalah seperti yang kuinginkan (debug di browser).
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+for `vue-datatables has no source code` so you havent read the source code completely?
+jangan berasumsi tanpa bukti, i have update `AGENTS.md` for this behavior.
+
+for `Plan marked "COMPLETE" but not actually done` perlu di eskalasi dan di eksekusi.
+
+
+for `No TypeScript types` what types and which pkgs?
+
+for `React packages in README don't appear to exist` setuju.
+
+for `Inconsistent tooling` setuju, aku tetapkan untuk pakai vitest dan Playwright.
+
+catat & simpan dulu sebagai planning di `/home/anoop/works/jsmono/.agents/works/002.md`.
+jangan eksekusi, aku tinjau dulu, lalu diskusi lagi.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+for `vue-datatables` tetap curator-only gak perlu wrapper.
+for `React packages` yes.
+for JSR pake `publish` field di `package.json`.
+for `Urutan prioritas P2` you decide, aku percayakan padamu.

@@ -67,8 +67,95 @@ bantu adjust:
 - setiap card di list page, kasih link untuk bisa langsung ke taiga
 - untuk deskripsi dan komentar, isinya itu bisa html atau markdown, jadi perlu pakai innerHTML bukan innerText.
 - untuk filter user, kalo belum pilih project, munculkan semua user yang ada.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+bantu adjust mekanisme sprint:
+- bisa bulk add usors from backlog or another sprint
+- bisa bulk remove usors from sprint
+
+bikin planning termasuk checklist di `/var/www/html/tttaiga/.agents/works/002.md`.
+jangan eksekusi, akan aku tinjau.
+
+you must Understand this project 100%.
+interogate me until you have 100% confident about what I actually want, not what I think I should want.
+
+When in doubt, prompt it out.
+
+━━━━━━━━━━━━
+
+adjustments: planning include shared filter but for filter project only.
+
+━━━━━━━━━━━━
+
+why filter project is in separate card-header/section?
+you can just group it together in single card with filter "Select Sprint" and button "Load Planning".
+
+why you dont use select2 for project filter like everything else?
+there are 100+ project and the filter only showing 10.
+
+why project filter not auto selected based on shared filter mechanism?
+
+why you add label to filter?
+everything else is using select2 placeholder instead of label.
+
+i want you rename `sprint-planning.php` to `sprint_plan_form.php`.
+━━━━━━━━━━━━
+
+lakukan validasi dan evaluasi keseluruhan,
+make sure nothing is missed including side effects.
+
+untuk penyesuaian darimu:
+- SSoT
+- simple
+- explicit
+- reusable existing features
+- dont reinvent features
+- keep js sane and follow global
+- i dont care about best practices and security concerns.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+aku merasa modul sprint planning yang created by other agent is:
+- tidak efektif
+- tidak wajar
+- belum maksimal
+
+wdyt.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+make sure nothing is missed including side effects.
+also help fix `ada 1 error pre-existing di vendor web-skit (dark-mode-toggle querySelector null)`.
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+dari taiga API yang sudah kamu pelajari, is existing implementasi sudah benar atau belum?
+help me audit it, write down everything to `/var/www/html/tttaiga/.agents/works/003-api.md`.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+with that, bisa diambil kesimpulan bahwa:
+- it is a special form for building a sprint task contents from backlog or other sprints
+- that mean no need for navbar, because you must choose a sprint.
+- it cannot be bulk
+- you shouldnt do it for managing multiple sprints, only a sprint.
+- that mean you need to specific action for "create" and "update" for a sprint.
+
+wdyt? jangan eksekusi dulu, mari kita diskusikan.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+for "It IS bulk — drag multiple USORs, click multiple removes, single "Save Changes" = batch PATCH. That's the whole point." yes and no.
+you only manage a sprint, but you manage the content in bulk.
+
+for "Navbar = global navigation (switch to Usors, Epiks, Projects, logout). Page still needs it. Sprint selection happens inside the page via dropdown.",
+lets me reword my sentence: no need for specific link for it in global navbar, because you must choose a sprint.
+
+wdyt? jangan eksekusi dulu, mari kita diskusikan.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+karena real taiga API cant filter by epic but user_story,
+maka fungsi proxy adalah konversi filter epic jadi filter user_story.
+
+benar begitu?
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

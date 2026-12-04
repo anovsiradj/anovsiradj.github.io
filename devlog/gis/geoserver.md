@@ -7,7 +7,7 @@ ekstrak arsip, contoh: "D:/geoserver/geoserver-2.23.0-bin".
 
 bikin folder baru untuk simpan data dari geoserver, contoh: "D:/geoserver/data".
 
-ganti port server dengan ubah file "D:/geoserver/geoserver-2.23.0-bin/start.ini" baris "jetty.http.port=8080" menjadi "jetty.http.port=1100"
+ganti port server dengan ubah file "D:/geoserver/geoserver-2.23.0-bin/start.ini" baris "jetty.http.port=8080" menjadi "jetty.http.port=5110"
 
 tambah env var windows dengan key "GEOSERVER_HOME" dan val "D:/geoserver/geoserver-2.23.0-bin".
 

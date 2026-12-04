@@ -17,3 +17,13 @@ pnpm install
 pnpm run build
 pnpm dsh web
 ```
+
+# deepseek harness
+
+```sh
+pnpx @deepseek-ai/dsh web
+pnpx @deepseek-ai/dsh web --no-open
+
+# https://github.com/Ebony-Vinyl/dsh-our-free-model
+dsh plugin --profile web add /home/anoop/tmp/dsh-our-free-model
+```

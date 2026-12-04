@@ -2,18 +2,16 @@
 ## Terminologi
 - copas = Copy + Paste
 - SSoT = Single Source of Truth
-- selalu menggunakan penulisan dan penamaan yang sama, hindari konversi terjemahan atau penulisan.
+- PoC = Proof of Concept
+- selalu menggunakan penulisan penamaan as-is (explicit), hindari konversi terjemahan atau penulisan penamaan (mapping).
 
 ## Metodologi
+- maksimalkan SSoT jika memungkinkan tapi jangan dipaksakan.
 - terapkan polymorphic anti-pattern untuk everything.
 - terapkan high coupling dengan facade pattern, sehingga bisa menjadi Hybrid loose coupling.
+- terapkan metode sebelum implementasi source code: Observe (Amati), Imitate (Tiru), Modify (Modifikasi).
 
-selalu menerapkan metode ini dalam implementasi source sode:
-- Observe (Amati)
-- Imitate (Tiru)
-- Modify (Modifikasi)
-
-## Server
+## Local Server
 - jangan menjalankan local server secara manual, karena sudah disediakan. untuk mengetahuinya URL nya, cek `DEBUG_URL` di `.env`.
 - jika lokal server belum tersedia, kamu harus minta aku untuk menjalankannya, jangan menjalankannya sendiri.
 - untuk kredensial login, cek `DEBUG_*` di `.env`.
